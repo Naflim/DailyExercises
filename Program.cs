@@ -5,7 +5,7 @@ class Program
 {
     public static void Main()
     {
-        var result = MinimumAverageDifference.Run([0]);
-        Console.WriteLine(result);
+        var result = ArrayChange.Run([1, 2], [[1, 3], [2, 1], [3, 2]]);
+        Console.WriteLine(string.Join(", ", result));
     }
 }
